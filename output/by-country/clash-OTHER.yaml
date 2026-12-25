@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
   type: vless
-  server: cu.877774.xyz
+  server: cloudflare.182682.xyz
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -19,19 +19,20 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 02 - xiaohe
-  type: vless
-  server: icook.hk
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  type: vmess
+  server: 188.114.97.6
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /
+    path: /ws?ed
     headers:
-      Host: xx.jimobenpao.com
+      Host: vmess.lbw666.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
